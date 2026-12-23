@@ -1,4 +1,7 @@
-# Exclude private commercial packages and client-named files from public GitHub repo
+# Exclude study materials, slides, notes, and private commercial packages
+Tự học angten/
+Slides/
+notes/
 DuAn_Mabaso2018_DualBand_Patch/
 A_Dual-Band_Circularly_Polarized_Complementary_Antenna (Lê Hải Nam).pdf
 
