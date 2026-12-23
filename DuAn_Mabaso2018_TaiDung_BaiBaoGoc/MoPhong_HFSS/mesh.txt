@@ -1,0 +1,16 @@
+HFSS Mesh Statistics
+  Project:           Mabaso2018_Orig
+  Design:            Mabaso2018_Orig_orig
+  Solution setup:    Setup1
+  Design variation:  AirPad='38mm' Ell_maj='5mm' Ell_min='3mm' H_sub='1.5mm' L_coax='5mm' L_slot='20mm' Lg='50mm' Lp='25mm' R_in='0.65000000000000002mm' R_out='2.335mm' T_wall='0.40000000000000002mm' W_slot='3mm' Wg='50mm' Wp='25mm' X_slotA='-18.5mm' X_slotB='-10mm' X_slotC='13.5mm' Xf='-1mm' Y_slotA='9mm' Y_slotB='-7.5999999999999996mm' Y_slotC='0mm' Yf='6.5mm'
+
+Total number of mesh elements: 25392
+               |     Num Tets  | Min edge length  | Max edge length  | RMS edge length  |     Min tet vol  |     Max tet vol  |    Mean tet vol  |  Std Devn (vol)  |
+     Substrate |        10619  |        0.343591  |         10.9929  |         1.97534  |      0.00163487  |         19.6309  |        0.352958  |         1.12966  |
+       CoaxPin |          307  |        0.521673  |          2.2644  |         1.30735  |     0.000895541  |        0.199117  |       0.0273862  |       0.0268842  |
+CoaxDielectric |         1152  |        0.646927  |         3.52749  |         1.33139  |      0.00683452  |        0.487775  |       0.0668331  |       0.0595954  |
+ CoaxOuterWall |          218  |        0.986478  |         5.11261  |         2.90705  |       0.0260623  |         0.34888  |          0.1424  |       0.0922106  |
+       CoaxCap |          234  |        0.497488  |         5.05362  |         2.06014  |      0.00122902  |         2.23095  |       0.0978652  |        0.194242  |
+        AirBox |        12862  |        0.361455  |         32.3656  |         11.5415  |      0.00329229  |         1912.93  |          101.53  |         194.428  |
+
+ |

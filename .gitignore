@@ -1,0 +1,13 @@
+# Exclude private commercial packages and client-named files from public GitHub repo
+DuAn_Mabaso2018_DualBand_Patch/
+A_Dual-Band_Circularly_Polarized_Complementary_Antenna (Lê Hải Nam).pdf
+
+# Archives and temporary files
+*.rar
+~$*
+*.tmp
+*.lock
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

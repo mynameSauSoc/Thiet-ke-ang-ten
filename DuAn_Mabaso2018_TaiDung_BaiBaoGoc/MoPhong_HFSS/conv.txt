@@ -1,0 +1,25 @@
+DesignVariation : AirPad='38mm' Ell_maj='5mm' Ell_min='3mm' H_sub='1.5mm' L_coax='5mm' L_slot='20mm' Lg='50mm' Lp='25mm' R_in='0.65000000000000002mm' R_out='2.335mm' T_wall='0.40000000000000002mm' W_slot='3mm' Wg='50mm' Wp='25mm' X_slotA='-18.5mm' X_slotB='-10mm' X_slotC='13.5mm' Xf='-1mm' Y_slotA='9mm' Y_slotB='-7.5999999999999996mm' Y_slotC='0mm' Yf='6.5mm'
+Setup : Setup1
+
+==================
+Number of Passes
+Completed : 7
+Maximum   : 12
+Minimum   : 2
+==================
+Criterion : Max Mag. Delta S
+Target    : 0.025
+Current   : 0.010929
+Target Consecutive Passes  : 2
+Current Consecutive Passes : 2
+Converged : Yes
+==================
+Pass Number|Solved Elements|Max Mag. Delta S|
+          1|           7345|             N/A|
+          2|           9169|         0.50492|
+          3|          11439|         0.10815|
+          4|          14285|        0.076907|
+          5|          17844|        0.034846|
+          6|          21368|        0.018066|
+          7|          24633|        0.010929|
+

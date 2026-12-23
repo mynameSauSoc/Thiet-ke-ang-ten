@@ -1,0 +1,408 @@
+HFSS Profile
+  Project:           Mabaso2018_Improved
+  Design:            Mabaso2018_Improved_improved
+  Solution setup:    Setup1
+  Design variation:  AirPad='38mm' Ell_maj='5mm' Ell_min='3mm' H_sub='1.6000000000000001mm' L_coax='5mm' L_slot='20mm' Lg='50mm' Lp='23.5mm' R_in='0.65000000000000002mm' R_out='2.335mm' T_wall='0.40000000000000002mm' W_slot='3mm' Wg='50mm' Wp='23.5mm' X_slotA='-19mm' X_slotB='-10mm' X_slotC='12.5mm' Xf='-1mm' Y_slotA='10mm' Y_slotB='-5.9699999999999998mm' Y_slotC='0mm' Yf='6.5mm'
+
+Task                                                           Real Time  CPU Time  Memory  Information
+----                                                           ---------  --------  ------  -----------
+
+Start                                                                                       Time:  12/22/2026 14:08:10; Host: LQCDZ-LAPTOPCUA; Processor: 8; OS: NT 10.0; HFSS 2020.1.0
+                                                                                            Executing from C:\Program Files\AnsysEM\AnsysEM20.1\Win64\HFSSCOMENGINE.exe
+                                                                                            HPC Enabled
+                                                                                            Allow off core: True
+                                                                                            Using automatic settings
+                                                                                            Machines:
+                                                                                            LQCDZ-LAPTOPCUA [7.8 GB]: RAM Limit: 90.000000%, 3 cores
+                                                                                            Solution Basis Order: 1
+                                                                                            
+Design Validation                                                                           Elapsed time : 00:00:00 , Hfss ComEngine Memory : 64.8 M
+                                                                                            Perform full validations with standard port validations
+                                                                                            
+Initial Meshing                                                                             Time:  12/22/2026 14:08:10
+Volume                                                                                      
+  Mesh TAU3                                                    00:00:01   00:00:01  47.9 M  9906 tetrahedra
+  Mesh TAU (Coarsening)                                        00:00:01   00:00:01  47.9 M  2967 tetrahedra
+Mesh Refinement                                                                             Manual Seed Based
+  Mesh (volume, seed)                                          00:00:00   00:00:00  35.3 M  6364 tetrahedra
+Mesh Refinement                                                                             Lambda Based
+  Mesh (lambda based)                                          00:00:00   00:00:00  35.2 M  7673 tetrahedra
+Simulation Setup                                               00:00:00   00:00:00  41 M    Disk = 0 Bytes
+Port Adaptation                                                00:00:00   00:00:00  53.6 M  Disk = 41.8 KBytes, 7070 tetrahedra 
+  Mesh (port based)                                            00:00:00   00:00:00  34.5 M  7874 tetrahedra
+                                                                                            Patch_Mesh
+Initial Meshing                                                                             Elapsed time: 00:00:05
+                                                                                            
+Adaptive Meshing                                                                            Time:  12/22/2026 14:08:16
+Adaptive Pass 1                                                                             Frequency:  5.8GHz
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:00   00:00:00  41.9 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:00   00:00:00  98.8 M  Disk = 2 Bytes, 7170 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:01   00:00:03  311 M   Disk = 1.36 KBytes, matrix size 47607 , matrix bandwidth  20.9 
+Field Recovery                                                 00:00:00   00:00:00  311 M   Disk = 1.17 MBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  67 M    Adaptive Pass 1
+                                                                                            
+Adaptive Pass 2                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:00   00:00:00  37 M    9671 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:00   00:00:00  44.3 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:00   00:00:01  114 M   Disk = 0 Bytes, 8935 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:01   00:00:03  397 M   Disk = 0 Bytes, matrix size 58787 , matrix bandwidth  21.2 
+Field Recovery                                                 00:00:00   00:00:00  397 M   Disk = 657 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  68 M    Adaptive Pass 2
+                                                                                            
+Adaptive Pass 3                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:00   00:00:00  38.8 M  11906 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:00   00:00:00  47.6 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:00   00:00:01  134 M   Disk = 2 Bytes, 11164 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:02   00:00:05  518 M   Disk = 4 Bytes, matrix size 72933 , matrix bandwidth  21.4 
+Field Recovery                                                 00:00:00   00:00:00  518 M   Disk = 747 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  68.9 M  Adaptive Pass 3
+                                                                                            
+Adaptive Pass 4                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:01   00:00:01  40.9 M  14700 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:00   00:00:00  51.6 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:00   00:00:01  158 M   Disk = 0 Bytes, 13954 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:03   00:00:07  655 M   Disk = 0 Bytes, matrix size 90629 , matrix bandwidth  21.6 
+Field Recovery                                                 00:00:00   00:00:00  655 M   Disk = 856 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  68.9 M  Adaptive Pass 4
+                                                                                            
+Adaptive Pass 5                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:01   00:00:01  43.3 M  18189 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:00   00:00:00  56.8 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:00   00:00:02  189 M   Disk = 0 Bytes, 17437 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:05   00:00:11  692 M   Disk = 2 Bytes, matrix size 112731 , matrix bandwidth  21.7 
+Field Recovery                                                 00:00:00   00:00:00  692 M   Disk = 991 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  69 M    Adaptive Pass 5
+                                                                                            
+Adaptive Pass 6                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:01   00:00:01  46.8 M  22550 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:01   00:00:01  62.8 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:00   00:00:02  226 M   Disk = 0 Bytes, 21794 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:08   00:00:16  909 M   Disk = 1 Bytes, matrix size 140405 , matrix bandwidth  21.8 
+Field Recovery                                                 00:00:00   00:00:01  909 M   Disk = 1.13 MBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  69 M    Adaptive Pass 6
+                                                                                            
+Adaptive Pass 7                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:01   00:00:01  46.6 M  24416 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:01   00:00:01  65.4 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:01   00:00:02  242 M   Disk = 0 Bytes, 23660 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:05   00:00:12  1.12 G  Disk = 1 Bytes, matrix size 152267 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.12 G  Disk = 927 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  68.6 M  Adaptive Pass 7
+                                                                                            
+Adaptive Pass 8                                                                             Frequency:  5.8GHz
+  Mesh (volume, adaptive)                                      00:00:01   00:00:01  50.4 M  28637 tetrahedra
+                                                                                            
+Adaptive Meshing Frequency: 5.8GHz on LQCDZ-LAPTOPCUANGUOIDEP                               
+Simulation Setup                                               00:00:01   00:00:01  71.9 M  Disk = 0 Bytes
+Matrix Assembly                                                00:00:01   00:00:03  279 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS3                                                    00:00:10   00:00:22  1.01 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:01  1.01 G  Disk = 1.22 MBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  40.8 M  Adaptive Pass 8
+                                                                                            Adaptive Passes converged
+                                                                                            
+Adaptive Meshing                                                                            Elapsed time: 00:01:07
+                                                                                            
+Frequency Sweep                                                                             Time:  12/22/2026 14:09:23
+                                                                                            
+Solution: Sweep_FF_Low                                                                      Discrete HFSS Frequency Sweep, Solving Distributed - up to 3 frequencies in parallel
+                                                                                            From 2.36GHz to 2.52GHz, 9 Frequencies
+                                                                                            
+                                                                                            HPC Enabled
+                                                                                            Frequency Group #1
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 2.48GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  164 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:30   00:00:23  725 M   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  725 M   Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 2.5GHz on LQCDZ-LAPTOPCUA                                                        
+Simulation Setup                                               00:00:01   00:00:01  77.7 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:30   00:00:24  581 M   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  581 M   Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 2.52GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:31   00:00:22  721 M   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  722 M   Disk = 320 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  7.34 M  Frequency Group #1; Discrete frequency sweep
+                                                                                            
+                                                                                            HPC Enabled
+                                                                                            Frequency Group #2
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 2.46GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:19  976 M   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  976 M   Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 2.44GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  78 M    Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:20  982 M   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  982 M   Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 2.42GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.7 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:20  982 M   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  983 M   Disk = 320 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  6.07 M  Frequency Group #2; Discrete frequency sweep
+                                                                                            
+                                                                                            HPC Enabled
+                                                                                            Frequency Group #3
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 2.4GHz on LQCDZ-LAPTOPCUA                                                        
+Simulation Setup                                               00:00:01   00:00:01  77.7 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:20  1.2 G   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.2 G   Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 2.38GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  162 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:20  1.2 G   Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.2 G   Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 2.36GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:20  1.16 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.16 G  Disk = 320 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  9.88 M  Frequency Group #3; Discrete frequency sweep
+                                                                                            
+Frequency Sweep Sweep_FF_Low                                                                Elapsed Time: 00:01:41 (Discrete sweep)
+                                                                                            
+Solution: Sweep_FF_High                                                                     Discrete HFSS Frequency Sweep, Solving Distributed - up to 3 frequencies in parallel
+                                                                                            From 5.7GHz to 5.9GHz, 9 Frequencies
+                                                                                            
+                                                                                            Frequency: 5.8GHz has already been solved
+                                                                                            
+                                                                                            HPC Enabled
+                                                                                            Frequency Group #1
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 5.875GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:20  1.04 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.04 G  Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 5.85GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:20  1.01 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.01 G  Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 5.9GHz on LQCDZ-LAPTOPCUA                                                        
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  164 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:23   00:00:20  1.05 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.05 G  Disk = 320 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  15.3 M  Frequency Group #1; Discrete frequency sweep
+                                                                                            
+                                                                                            HPC Enabled
+                                                                                            Frequency Group #2
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 5.825GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  162 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:23   00:00:21  1.07 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:01   00:00:00  1.07 G  Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 5.775GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.8 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:23   00:00:21  1.07 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.07 G  Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 5.75GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.7 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:23   00:00:21  1.06 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.06 G  Disk = 320 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  11 M    Frequency Group #2; Discrete frequency sweep
+                                                                                            
+                                                                                            HPC Enabled
+                                                                                            Frequency Group #3
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 5.725GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:21  1.36 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.36 G  Disk = 320 KBytes, 1 excitations 
+                                                                                            
+Frequency: 5.7GHz on LQCDZ-LAPTOPCUA                                                        
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  162 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:21  1.36 G  Disk = 0 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  1.36 G  Disk = 320 KBytes, 1 excitations 
+Data Transfer                                                  00:00:00   00:00:00  14.3 M  Frequency Group #3; Discrete frequency sweep
+                                                                                            
+Frequency Sweep Sweep_FF_High                                                               Elapsed Time: 00:01:32 (Discrete sweep)
+                                                                                            
+Solution: Sweep_S11                                                                         Interpolating HFSS Frequency Sweep, Solving Distributed - up to 3 frequencies in parallel
+                                                                                            From 2GHz to 6.5GHz, 451 Frequencies
+                                                                                            HPC Enabled
+                                                                                            
+                                                                                            Distributed Solve Group #1
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 6.5GHz on LQCDZ-LAPTOPCUA                                                        
+Simulation Setup                                               00:00:01   00:00:01  77.8 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 1 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:21  559 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  559 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 2GHz on LQCDZ-LAPTOPCUA                                                          
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:21  531 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  531 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 4.25GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:21  557 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  557 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            Basis Element # 1, Frequency: 6.5GHz; Additional basis points are needed before the interpolation error can be computed.
+                                                                                            Basis Element # 2, Frequency: 2GHz; Additional basis points are needed before the interpolation error can be computed.
+                                                                                            Basis Element # 3, Frequency: 4.25GHz; S Matrix Error = 140.160%
+                                                                                            
+                                                                                            Frequency: 5.8GHz has already been solved
+                                                                                            Basis Element # 4, Frequency: 5.8GHz; S Matrix Error =  37.079%
+                                                                                            HPC Enabled
+                                                                                            
+                                                                                            Distributed Solve Group #2
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 6.15GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  162 M   Disk = 1 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:20   00:00:20  525 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  525 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 5.025GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  164 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:20  558 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  558 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 3.125GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.9 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:20   00:00:20  527 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  527 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            Basis Element # 5, Frequency: 6.15GHz; S Matrix Error =  36.405%
+                                                                                            Basis Element # 6, Frequency: 5.025GHz; S Matrix Error =  16.779%
+                                                                                            Basis Element # 7, Frequency: 3.125GHz; S Matrix Error =  12.438%
+Data Transfer                                                  00:00:00   00:00:00  20.1 M  Frequency Group #2; Interpolating frequency sweep
+                                                                                            
+                                                                                            Frequency: 2.52GHz has already been solved
+                                                                                            Basis Element # 8, Frequency: 2.52GHz; S Matrix Error =  16.174%
+                                                                                            
+                                                                                            Frequency: 2.36GHz has already been solved
+                                                                                            Basis Element # 9, Frequency: 2.36GHz; S Matrix Error =   3.882%
+                                                                                            HPC Enabled
+                                                                                            
+                                                                                            Distributed Solve Group #3
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 5.4125GHz on LQCDZ-LAPTOPCUA                                                     
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:20  560 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  560 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 2.18GHz on LQCDZ-LAPTOPCUA                                                       
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:21  559 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  559 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 6.325GHz on LQCDZ-LAPTOPCUA                                                      
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  162 M   Disk = 1 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:21  560 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  560 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            Basis Element # 10, Frequency: 5.4125GHz; S Matrix Error =   2.994%
+                                                                                            Basis Element # 11, Frequency: 2.18GHz; S Matrix Error =   1.003%
+                                                                                            Basis Element # 12, Frequency: 6.325GHz; S Matrix Error =   1.322%
+Data Transfer                                                  00:00:00   00:00:00  20.2 M  Frequency Group #3; Interpolating frequency sweep
+                                                                                            
+                                                                                            Frequency: 5.9GHz has already been solved
+                                                                                            Frequency: 5.7GHz has already been solved
+                                                                                            Basis Element # 13, Frequency: 5.7GHz; S Matrix Error =   1.068%
+                                                                                            Basis Element # 14, Frequency: 5.9GHz; S Matrix Error =   1.296%
+                                                                                            HPC Enabled
+                                                                                            
+                                                                                            Distributed Solve Group #4
+                                                                                            
+                                                                                            Solving with MPI (IBM-Platform Computing MPI)
+                                                                                            
+Frequency: 4.6375GHz on LQCDZ-LAPTOPCUA                                                     
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:21  559 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  559 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 3.6875GHz on LQCDZ-LAPTOPCUA                                                     
+Simulation Setup                                               00:00:01   00:00:01  77.6 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:21   00:00:21  559 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  559 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            
+Frequency: 5.21875GHz on LQCDZ-LAPTOPCUA                                                    
+Simulation Setup                                               00:00:01   00:00:01  77.5 M  Disk = 0 Bytes, 27877 tetrahedra 
+Matrix Assembly                                                00:00:02   00:00:02  163 M   Disk = 0 Bytes, 27877 tetrahedra , P1: 118 triangles 
+Solver DCS1                                                    00:00:22   00:00:21  559 M   Disk = 1 Bytes, matrix size 179063 , matrix bandwidth  21.9 
+Field Recovery                                                 00:00:00   00:00:00  559 M   Disk = 0 Bytes, 1 excitations 
+                                                                                            Basis Element # 15, Frequency: 4.6375GHz; S Matrix Error =   1.693%
+                                                                                            Basis Element # 16, Frequency: 3.6875GHz; S Matrix Error =   1.491%
+                                                                                            Basis Element # 17, Frequency: 5.21875GHz; Scattering matrix quantities converged; Passive within tolerance
+Data Transfer                                                  00:00:00   00:00:00  20.1 M  Frequency Group #4; Interpolating frequency sweep
+                                                                                            
+                                                                                            Interpolating sweep converged and is passive
+Distributed Interpolating Frequency Sweep                                                   HFSS: Elapsed Time: 00:01:56
+                                                                                            
+Frequency Sweep                                                                             Elapsed time: 00:05:12
+                                                                                            
+Simulation Summary:                                                                         
+Design Validation                                                                           Elapsed time: 00:00:00, total memory: 64.8 MB
+Initial Meshing                                                                             Elapsed time: 00:00:05, total memory: 0.05235 GB
+Adaptive Meshing                                                                            Elapsed time: 00:01:07, total memory: 1.121 GB
+Frequency Sweep                                                                             Elapsed time: 00:05:12, total memory: 3.563 GB
+                                                                                            
+Solution Process                                                                            Elapsed time : 00:06:25 , Hfss ComEngine Memory : 69.6 M
+Total                                                                                       Time:  12/22/2026 14:14:36, Status: Normal Completion
+                                                                                            
